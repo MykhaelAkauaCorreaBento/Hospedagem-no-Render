@@ -1,3 +1,5 @@
+import historicoInflacao from "../dados/dados.js";
+
 export const buscarHistorico = () => {
   return historicoInflacao;
 }
@@ -62,4 +64,5 @@ export const validacaoErro = (valor, dataInicialMes, dataInicialAno, dataFinalMe
   } else {
     return false;
   }
+
 };
